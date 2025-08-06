@@ -1,6 +1,5 @@
-# مشروع التنبؤ بمرض السكري
+# Diabetes Prediction Project
 
-**المؤلف:** محمد المدهون
+**Author:** Mohamed Madhoun
 
-هذا المشروع عبارة عن تحليل بيانات وتطبيق نماذج تعلم الآلة للتنبؤ بمرض السكري باستخدام مجموعة بيانات Pima Indians Diabetes Dataset. يتضمن المشروع خطوات تحميل البيانات، المعالجة المسبقة، بناء خطوط أنابيب (pipelines) لنمذجة البيانات، وتدريب نماذج تصنيف مختلفة مثل الانحدار اللوجستي والغابات العشوائية، وتقييم أدائها.
-
+This project involves data analysis and applying machine learning models to predict diabetes using the Pima Indians Diabetes Dataset. The project includes steps such as data loading, preprocessing, building modeling pipelines, training various classification models like logistic regression and random forests, and evaluating their performance.
